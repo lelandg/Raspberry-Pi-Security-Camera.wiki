@@ -1,5 +1,5 @@
 Welcome to the Raspberry-Pi-Security-Camera wiki! This project is codenamed JamPi.
-
+![JamPi logo](https://github.com/lelandg/Raspberry-Pi-Security-Camera/blob/master/jampi.png)
 
 For now, all documentation is in the [ReadMe.md](https://github.com/lelandg/Raspberry-Pi-Security-Camera/blob/master/README.md)
 
